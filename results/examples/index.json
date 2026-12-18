@@ -1,0 +1,57 @@
+{
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "size": 20000,
+  "params": {
+    "since": "2026-05-01",
+    "until": "2026-05-07"
+  },
+  "before": {
+    "plan": [
+      [
+        3,
+        0,
+        0,
+        "SCAN competition"
+      ],
+      [
+        13,
+        0,
+        0,
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    ],
+    "ms": [
+      1.196577,
+      1.063188,
+      1.100724,
+      0.90315,
+      1.047885,
+      1.044991,
+      0.971392
+    ],
+    "median_ms": 1.047885
+  },
+  "after": {
+    "plan": [
+      [
+        3,
+        0,
+        0,
+        "SEARCH competition USING COVERING INDEX ix_day (day>? AND day<?)"
+      ]
+    ],
+    "ms": [
+      0.04732,
+      0.049613,
+      0.048392,
+      0.047991,
+      0.047711,
+      0.04766,
+      0.04768
+    ],
+    "median_ms": 0.047711
+  },
+  "equal": true,
+  "count": 140
+}

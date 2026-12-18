@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "id": "LJ",
+      "label": "Прыжок в длину",
+      "unit": "м",
+      "maxTries": 3
+    },
+    {
+      "id": "R100",
+      "label": "Бег на 100 м",
+      "unit": "с",
+      "maxTries": 1
+    },
+    {
+      "id": "SP",
+      "label": "Толкание ядра",
+      "unit": "м",
+      "maxTries": 3
+    }
+  ],
+  "meets": [
+    {
+      "id": "M1",
+      "title": "Кубок кампуса. Этап 1",
+      "date": "2026-05-16"
+    }
+  ],
+  "starts": [
+    {
+      "id": "S001",
+      "meet": "M1",
+      "bib": "A01",
+      "event": "LJ"
+    },
+    {
+      "id": "S002",
+      "meet": "M1",
+      "bib": "A02",
+      "event": "LJ"
+    },
+    {
+      "id": "S003",
+      "meet": "M1",
+      "bib": "A03",
+      "event": "R100"
+    },
+    {
+      "id": "S004",
+      "meet": "M1",
+      "bib": "A04",
+      "event": "R100"
+    },
+    {
+      "id": "S005",
+      "meet": "M1",
+      "bib": "A01",
+      "event": "R100"
+    }
+  ],
+  "results": [
+    {
+      "start": "S001",
+      "no": 1,
+      "value": 5.12,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S001",
+      "no": 2,
+      "value": null,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S002",
+      "no": 1,
+      "value": 5.34,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S003",
+      "no": 1,
+      "value": 12.4,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S005",
+      "no": 1,
+      "value": null,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S999",
+      "no": 1,
+      "value": 5.1,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S001",
+      "no": 3,
+      "value": 5.1,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S001",
+      "no": 4,
+      "value": 5.1,
+      "unit": "м",
+      "judge": "J1"
+    }
+  ]
+}

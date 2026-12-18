@@ -1,0 +1,1716 @@
+{
+  "events": [
+    {
+      "id": "LJ",
+      "label": "Прыжок в длину",
+      "unit": "м",
+      "maxTries": 3
+    },
+    {
+      "id": "R100",
+      "label": "Бег на 100 м",
+      "unit": "с",
+      "maxTries": 1
+    },
+    {
+      "id": "SP",
+      "label": "Толкание ядра",
+      "unit": "м",
+      "maxTries": 3
+    }
+  ],
+  "meets": [
+    {
+      "id": "M1",
+      "title": "Кубок кампуса. Этап 1",
+      "date": "2026-05-16"
+    },
+    {
+      "id": "M2",
+      "title": "Кубок кампуса. Этап 2",
+      "date": "2026-06-16"
+    },
+    {
+      "id": "M3",
+      "title": "Кубок кампуса. Этап 3",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "M4",
+      "title": "Кубок кампуса. Этап 4",
+      "date": "2026-08-16"
+    }
+  ],
+  "starts": [
+    {
+      "id": "S001",
+      "meet": "M1",
+      "bib": "A01",
+      "event": "LJ"
+    },
+    {
+      "id": "S002",
+      "meet": "M1",
+      "bib": "A02",
+      "event": "R100"
+    },
+    {
+      "id": "S003",
+      "meet": "M1",
+      "bib": "A03",
+      "event": "SP"
+    },
+    {
+      "id": "S004",
+      "meet": "M1",
+      "bib": "A04",
+      "event": "LJ"
+    },
+    {
+      "id": "S005",
+      "meet": "M1",
+      "bib": "A05",
+      "event": "R100"
+    },
+    {
+      "id": "S006",
+      "meet": "M1",
+      "bib": "A06",
+      "event": "SP"
+    },
+    {
+      "id": "S007",
+      "meet": "M1",
+      "bib": "A07",
+      "event": "LJ"
+    },
+    {
+      "id": "S008",
+      "meet": "M1",
+      "bib": "A08",
+      "event": "R100"
+    },
+    {
+      "id": "S009",
+      "meet": "M1",
+      "bib": "A09",
+      "event": "SP"
+    },
+    {
+      "id": "S010",
+      "meet": "M1",
+      "bib": "A10",
+      "event": "LJ"
+    },
+    {
+      "id": "S011",
+      "meet": "M1",
+      "bib": "A11",
+      "event": "R100"
+    },
+    {
+      "id": "S012",
+      "meet": "M1",
+      "bib": "A12",
+      "event": "SP"
+    },
+    {
+      "id": "S013",
+      "meet": "M1",
+      "bib": "A13",
+      "event": "LJ"
+    },
+    {
+      "id": "S014",
+      "meet": "M1",
+      "bib": "A14",
+      "event": "R100"
+    },
+    {
+      "id": "S015",
+      "meet": "M1",
+      "bib": "A15",
+      "event": "SP"
+    },
+    {
+      "id": "S016",
+      "meet": "M1",
+      "bib": "A16",
+      "event": "LJ"
+    },
+    {
+      "id": "S017",
+      "meet": "M1",
+      "bib": "A17",
+      "event": "R100"
+    },
+    {
+      "id": "S018",
+      "meet": "M1",
+      "bib": "A18",
+      "event": "SP"
+    },
+    {
+      "id": "S019",
+      "meet": "M1",
+      "bib": "A19",
+      "event": "LJ"
+    },
+    {
+      "id": "S020",
+      "meet": "M1",
+      "bib": "A20",
+      "event": "R100"
+    },
+    {
+      "id": "S021",
+      "meet": "M1",
+      "bib": "A21",
+      "event": "SP"
+    },
+    {
+      "id": "S022",
+      "meet": "M1",
+      "bib": "A22",
+      "event": "LJ"
+    },
+    {
+      "id": "S023",
+      "meet": "M1",
+      "bib": "A23",
+      "event": "R100"
+    },
+    {
+      "id": "S024",
+      "meet": "M1",
+      "bib": "A24",
+      "event": "SP"
+    },
+    {
+      "id": "S025",
+      "meet": "M2",
+      "bib": "A01",
+      "event": "R100"
+    },
+    {
+      "id": "S026",
+      "meet": "M2",
+      "bib": "A02",
+      "event": "SP"
+    },
+    {
+      "id": "S027",
+      "meet": "M2",
+      "bib": "A03",
+      "event": "LJ"
+    },
+    {
+      "id": "S028",
+      "meet": "M2",
+      "bib": "A04",
+      "event": "R100"
+    },
+    {
+      "id": "S029",
+      "meet": "M2",
+      "bib": "A05",
+      "event": "SP"
+    },
+    {
+      "id": "S030",
+      "meet": "M2",
+      "bib": "A06",
+      "event": "LJ"
+    },
+    {
+      "id": "S031",
+      "meet": "M2",
+      "bib": "A07",
+      "event": "R100"
+    },
+    {
+      "id": "S032",
+      "meet": "M2",
+      "bib": "A08",
+      "event": "SP"
+    },
+    {
+      "id": "S033",
+      "meet": "M2",
+      "bib": "A09",
+      "event": "LJ"
+    },
+    {
+      "id": "S034",
+      "meet": "M2",
+      "bib": "A10",
+      "event": "R100"
+    },
+    {
+      "id": "S035",
+      "meet": "M2",
+      "bib": "A11",
+      "event": "SP"
+    },
+    {
+      "id": "S036",
+      "meet": "M2",
+      "bib": "A12",
+      "event": "LJ"
+    },
+    {
+      "id": "S037",
+      "meet": "M2",
+      "bib": "A13",
+      "event": "R100"
+    },
+    {
+      "id": "S038",
+      "meet": "M2",
+      "bib": "A14",
+      "event": "SP"
+    },
+    {
+      "id": "S039",
+      "meet": "M2",
+      "bib": "A15",
+      "event": "LJ"
+    },
+    {
+      "id": "S040",
+      "meet": "M2",
+      "bib": "A16",
+      "event": "R100"
+    },
+    {
+      "id": "S041",
+      "meet": "M2",
+      "bib": "A17",
+      "event": "SP"
+    },
+    {
+      "id": "S042",
+      "meet": "M2",
+      "bib": "A18",
+      "event": "LJ"
+    },
+    {
+      "id": "S043",
+      "meet": "M2",
+      "bib": "A19",
+      "event": "R100"
+    },
+    {
+      "id": "S044",
+      "meet": "M2",
+      "bib": "A20",
+      "event": "SP"
+    },
+    {
+      "id": "S045",
+      "meet": "M2",
+      "bib": "A21",
+      "event": "LJ"
+    },
+    {
+      "id": "S046",
+      "meet": "M2",
+      "bib": "A22",
+      "event": "R100"
+    },
+    {
+      "id": "S047",
+      "meet": "M2",
+      "bib": "A23",
+      "event": "SP"
+    },
+    {
+      "id": "S048",
+      "meet": "M2",
+      "bib": "A24",
+      "event": "LJ"
+    },
+    {
+      "id": "S049",
+      "meet": "M3",
+      "bib": "A01",
+      "event": "SP"
+    },
+    {
+      "id": "S050",
+      "meet": "M3",
+      "bib": "A02",
+      "event": "LJ"
+    },
+    {
+      "id": "S051",
+      "meet": "M3",
+      "bib": "A03",
+      "event": "R100"
+    },
+    {
+      "id": "S052",
+      "meet": "M3",
+      "bib": "A04",
+      "event": "SP"
+    },
+    {
+      "id": "S053",
+      "meet": "M3",
+      "bib": "A05",
+      "event": "LJ"
+    },
+    {
+      "id": "S054",
+      "meet": "M3",
+      "bib": "A06",
+      "event": "R100"
+    },
+    {
+      "id": "S055",
+      "meet": "M3",
+      "bib": "A07",
+      "event": "SP"
+    },
+    {
+      "id": "S056",
+      "meet": "M3",
+      "bib": "A08",
+      "event": "LJ"
+    },
+    {
+      "id": "S057",
+      "meet": "M3",
+      "bib": "A09",
+      "event": "R100"
+    },
+    {
+      "id": "S058",
+      "meet": "M3",
+      "bib": "A10",
+      "event": "SP"
+    },
+    {
+      "id": "S059",
+      "meet": "M3",
+      "bib": "A11",
+      "event": "LJ"
+    },
+    {
+      "id": "S060",
+      "meet": "M3",
+      "bib": "A12",
+      "event": "R100"
+    },
+    {
+      "id": "S061",
+      "meet": "M3",
+      "bib": "A13",
+      "event": "SP"
+    },
+    {
+      "id": "S062",
+      "meet": "M3",
+      "bib": "A14",
+      "event": "LJ"
+    },
+    {
+      "id": "S063",
+      "meet": "M3",
+      "bib": "A15",
+      "event": "R100"
+    },
+    {
+      "id": "S064",
+      "meet": "M3",
+      "bib": "A16",
+      "event": "SP"
+    },
+    {
+      "id": "S065",
+      "meet": "M3",
+      "bib": "A17",
+      "event": "LJ"
+    },
+    {
+      "id": "S066",
+      "meet": "M3",
+      "bib": "A18",
+      "event": "R100"
+    },
+    {
+      "id": "S067",
+      "meet": "M3",
+      "bib": "A19",
+      "event": "SP"
+    },
+    {
+      "id": "S068",
+      "meet": "M3",
+      "bib": "A20",
+      "event": "LJ"
+    },
+    {
+      "id": "S069",
+      "meet": "M3",
+      "bib": "A21",
+      "event": "R100"
+    },
+    {
+      "id": "S070",
+      "meet": "M3",
+      "bib": "A22",
+      "event": "SP"
+    },
+    {
+      "id": "S071",
+      "meet": "M3",
+      "bib": "A23",
+      "event": "LJ"
+    },
+    {
+      "id": "S072",
+      "meet": "M3",
+      "bib": "A24",
+      "event": "R100"
+    },
+    {
+      "id": "S073",
+      "meet": "M4",
+      "bib": "A01",
+      "event": "LJ"
+    },
+    {
+      "id": "S074",
+      "meet": "M4",
+      "bib": "A02",
+      "event": "R100"
+    },
+    {
+      "id": "S075",
+      "meet": "M4",
+      "bib": "A03",
+      "event": "SP"
+    },
+    {
+      "id": "S076",
+      "meet": "M4",
+      "bib": "A04",
+      "event": "LJ"
+    },
+    {
+      "id": "S077",
+      "meet": "M4",
+      "bib": "A05",
+      "event": "R100"
+    },
+    {
+      "id": "S078",
+      "meet": "M4",
+      "bib": "A06",
+      "event": "SP"
+    },
+    {
+      "id": "S079",
+      "meet": "M4",
+      "bib": "A07",
+      "event": "LJ"
+    },
+    {
+      "id": "S080",
+      "meet": "M4",
+      "bib": "A08",
+      "event": "R100"
+    },
+    {
+      "id": "S081",
+      "meet": "M4",
+      "bib": "A09",
+      "event": "SP"
+    },
+    {
+      "id": "S082",
+      "meet": "M4",
+      "bib": "A10",
+      "event": "LJ"
+    },
+    {
+      "id": "S083",
+      "meet": "M4",
+      "bib": "A11",
+      "event": "R100"
+    },
+    {
+      "id": "S084",
+      "meet": "M4",
+      "bib": "A12",
+      "event": "SP"
+    },
+    {
+      "id": "S085",
+      "meet": "M4",
+      "bib": "A13",
+      "event": "LJ"
+    },
+    {
+      "id": "S086",
+      "meet": "M4",
+      "bib": "A14",
+      "event": "R100"
+    },
+    {
+      "id": "S087",
+      "meet": "M4",
+      "bib": "A15",
+      "event": "SP"
+    },
+    {
+      "id": "S088",
+      "meet": "M4",
+      "bib": "A16",
+      "event": "LJ"
+    },
+    {
+      "id": "S089",
+      "meet": "M4",
+      "bib": "A17",
+      "event": "R100"
+    },
+    {
+      "id": "S090",
+      "meet": "M4",
+      "bib": "A18",
+      "event": "SP"
+    },
+    {
+      "id": "S091",
+      "meet": "M4",
+      "bib": "A19",
+      "event": "LJ"
+    },
+    {
+      "id": "S092",
+      "meet": "M4",
+      "bib": "A20",
+      "event": "R100"
+    },
+    {
+      "id": "S093",
+      "meet": "M4",
+      "bib": "A21",
+      "event": "SP"
+    },
+    {
+      "id": "S094",
+      "meet": "M4",
+      "bib": "A22",
+      "event": "LJ"
+    },
+    {
+      "id": "S095",
+      "meet": "M4",
+      "bib": "A23",
+      "event": "R100"
+    },
+    {
+      "id": "S096",
+      "meet": "M4",
+      "bib": "A24",
+      "event": "SP"
+    }
+  ],
+  "results": [
+    {
+      "start": "S001",
+      "no": 1,
+      "value": 4.1,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S001",
+      "no": 2,
+      "value": 4.33,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S002",
+      "no": 1,
+      "value": 11.67,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S003",
+      "no": 1,
+      "value": 8.54,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S003",
+      "no": 2,
+      "value": null,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S004",
+      "no": 1,
+      "value": 4.61,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S004",
+      "no": 2,
+      "value": 4.84,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S005",
+      "no": 1,
+      "value": 12.18,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S006",
+      "no": 1,
+      "value": null,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S006",
+      "no": 2,
+      "value": 9.28,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S007",
+      "no": 1,
+      "value": 5.12,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S007",
+      "no": 2,
+      "value": 5.35,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S008",
+      "no": 1,
+      "value": 12.69,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S009",
+      "no": 1,
+      "value": 9.56,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S009",
+      "no": 2,
+      "value": 9.79,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S010",
+      "no": 1,
+      "value": 5.63,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S010",
+      "no": 2,
+      "value": 5.86,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S011",
+      "no": 1,
+      "value": 13.2,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S012",
+      "no": 1,
+      "value": 8.27,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S012",
+      "no": 2,
+      "value": 8.5,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S013",
+      "no": 1,
+      "value": 4.34,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S013",
+      "no": 2,
+      "value": 4.57,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S014",
+      "no": 1,
+      "value": 11.91,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S015",
+      "no": 1,
+      "value": 8.78,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S015",
+      "no": 2,
+      "value": 9.01,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S016",
+      "no": 1,
+      "value": 4.85,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S016",
+      "no": 2,
+      "value": 5.08,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S018",
+      "no": 1,
+      "value": 9.29,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S018",
+      "no": 2,
+      "value": 9.52,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S019",
+      "no": 1,
+      "value": 5.36,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S019",
+      "no": 2,
+      "value": 5.59,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S020",
+      "no": 1,
+      "value": 12.93,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S021",
+      "no": 1,
+      "value": 9.8,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S021",
+      "no": 2,
+      "value": 8.23,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S022",
+      "no": 1,
+      "value": 5.87,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S022",
+      "no": 2,
+      "value": 4.3,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S023",
+      "no": 1,
+      "value": 11.64,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S024",
+      "no": 1,
+      "value": 8.51,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S024",
+      "no": 2,
+      "value": 8.74,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S025",
+      "no": 1,
+      "value": 11.98,
+      "unit": "с",
+      "judge": "J2"
+    },
+    {
+      "start": "S026",
+      "no": 1,
+      "value": 8.85,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S026",
+      "no": 2,
+      "value": 9.08,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S027",
+      "no": 1,
+      "value": 4.92,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S027",
+      "no": 2,
+      "value": 5.15,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S028",
+      "no": 1,
+      "value": null,
+      "unit": "с",
+      "judge": "J2"
+    },
+    {
+      "start": "S029",
+      "no": 1,
+      "value": 9.36,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S029",
+      "no": 2,
+      "value": 9.59,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S030",
+      "no": 1,
+      "value": 5.43,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S030",
+      "no": 2,
+      "value": 5.66,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S031",
+      "no": 1,
+      "value": 13.0,
+      "unit": "с",
+      "judge": "J2"
+    },
+    {
+      "start": "S032",
+      "no": 1,
+      "value": 9.87,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S032",
+      "no": 2,
+      "value": 8.3,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S033",
+      "no": 1,
+      "value": 4.14,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S033",
+      "no": 2,
+      "value": 4.37,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S035",
+      "no": 1,
+      "value": 8.58,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S035",
+      "no": 2,
+      "value": 8.81,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S036",
+      "no": 1,
+      "value": 4.65,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S036",
+      "no": 2,
+      "value": null,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S037",
+      "no": 1,
+      "value": 12.22,
+      "unit": "с",
+      "judge": "J2"
+    },
+    {
+      "start": "S038",
+      "no": 1,
+      "value": 9.09,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S038",
+      "no": 2,
+      "value": 9.32,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S039",
+      "no": 1,
+      "value": null,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S039",
+      "no": 2,
+      "value": 5.39,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S040",
+      "no": 1,
+      "value": 12.73,
+      "unit": "с",
+      "judge": "J2"
+    },
+    {
+      "start": "S041",
+      "no": 1,
+      "value": 9.6,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S041",
+      "no": 2,
+      "value": 9.83,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S042",
+      "no": 1,
+      "value": 5.67,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S042",
+      "no": 2,
+      "value": 4.1,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S043",
+      "no": 1,
+      "value": 13.24,
+      "unit": "с",
+      "judge": "J2"
+    },
+    {
+      "start": "S044",
+      "no": 1,
+      "value": 8.31,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S044",
+      "no": 2,
+      "value": 8.54,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S045",
+      "no": 1,
+      "value": 4.38,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S045",
+      "no": 2,
+      "value": 4.61,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S046",
+      "no": 1,
+      "value": 11.95,
+      "unit": "с",
+      "judge": "J2"
+    },
+    {
+      "start": "S047",
+      "no": 1,
+      "value": 8.82,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S047",
+      "no": 2,
+      "value": null,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S048",
+      "no": 1,
+      "value": 4.89,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S048",
+      "no": 2,
+      "value": 5.12,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S049",
+      "no": 1,
+      "value": 9.16,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S049",
+      "no": 2,
+      "value": 9.39,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S050",
+      "no": 1,
+      "value": null,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S050",
+      "no": 2,
+      "value": 5.46,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S052",
+      "no": 1,
+      "value": 9.67,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S052",
+      "no": 2,
+      "value": 9.9,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S053",
+      "no": 1,
+      "value": 5.74,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S053",
+      "no": 2,
+      "value": 4.17,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S054",
+      "no": 1,
+      "value": 11.51,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S055",
+      "no": 1,
+      "value": 8.38,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S055",
+      "no": 2,
+      "value": 8.61,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S056",
+      "no": 1,
+      "value": 4.45,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S056",
+      "no": 2,
+      "value": 4.68,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S057",
+      "no": 1,
+      "value": 12.02,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S058",
+      "no": 1,
+      "value": 8.89,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S058",
+      "no": 2,
+      "value": null,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S059",
+      "no": 1,
+      "value": 4.96,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S059",
+      "no": 2,
+      "value": 5.19,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S060",
+      "no": 1,
+      "value": 12.53,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S061",
+      "no": 1,
+      "value": null,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S061",
+      "no": 2,
+      "value": 9.63,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S062",
+      "no": 1,
+      "value": 5.47,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S062",
+      "no": 2,
+      "value": 5.7,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S063",
+      "no": 1,
+      "value": 13.04,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S064",
+      "no": 1,
+      "value": 9.91,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S064",
+      "no": 2,
+      "value": 8.34,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S065",
+      "no": 1,
+      "value": 4.18,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S065",
+      "no": 2,
+      "value": 4.41,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S066",
+      "no": 1,
+      "value": 11.75,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S067",
+      "no": 1,
+      "value": 8.62,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S067",
+      "no": 2,
+      "value": 8.85,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S069",
+      "no": 1,
+      "value": 12.26,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S070",
+      "no": 1,
+      "value": 9.13,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S070",
+      "no": 2,
+      "value": 9.36,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S071",
+      "no": 1,
+      "value": 5.2,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S071",
+      "no": 2,
+      "value": 5.43,
+      "unit": "м",
+      "judge": "J3"
+    },
+    {
+      "start": "S072",
+      "no": 1,
+      "value": null,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S073",
+      "no": 1,
+      "value": 5.54,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S073",
+      "no": 2,
+      "value": 5.77,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S074",
+      "no": 1,
+      "value": 13.11,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S075",
+      "no": 1,
+      "value": 9.98,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S075",
+      "no": 2,
+      "value": 8.41,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S076",
+      "no": 1,
+      "value": 4.25,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S076",
+      "no": 2,
+      "value": 4.48,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S077",
+      "no": 1,
+      "value": 11.82,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S078",
+      "no": 1,
+      "value": 8.69,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S078",
+      "no": 2,
+      "value": 8.92,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S079",
+      "no": 1,
+      "value": 4.76,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S079",
+      "no": 2,
+      "value": 4.99,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S080",
+      "no": 1,
+      "value": 12.33,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S081",
+      "no": 1,
+      "value": 9.2,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S081",
+      "no": 2,
+      "value": 9.43,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S082",
+      "no": 1,
+      "value": 5.27,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S082",
+      "no": 2,
+      "value": 5.5,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S083",
+      "no": 1,
+      "value": null,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S084",
+      "no": 1,
+      "value": 9.71,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S084",
+      "no": 2,
+      "value": 9.94,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S086",
+      "no": 1,
+      "value": 11.55,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S087",
+      "no": 1,
+      "value": 8.42,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S087",
+      "no": 2,
+      "value": 8.65,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S088",
+      "no": 1,
+      "value": 4.49,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S088",
+      "no": 2,
+      "value": 4.72,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S089",
+      "no": 1,
+      "value": 12.06,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S090",
+      "no": 1,
+      "value": 8.93,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S090",
+      "no": 2,
+      "value": 9.16,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S091",
+      "no": 1,
+      "value": 5.0,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S091",
+      "no": 2,
+      "value": null,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S092",
+      "no": 1,
+      "value": 12.57,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S093",
+      "no": 1,
+      "value": 9.44,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S093",
+      "no": 2,
+      "value": 9.67,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S094",
+      "no": 1,
+      "value": null,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S094",
+      "no": 2,
+      "value": 5.74,
+      "unit": "м",
+      "judge": "J2"
+    },
+    {
+      "start": "S095",
+      "no": 1,
+      "value": 13.08,
+      "unit": "с",
+      "judge": "J3"
+    },
+    {
+      "start": "S096",
+      "no": 1,
+      "value": 9.95,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S096",
+      "no": 2,
+      "value": 8.38,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S999",
+      "no": 1,
+      "value": 5.1,
+      "unit": "м",
+      "judge": "J1"
+    },
+    {
+      "start": "S001",
+      "no": 3,
+      "value": 5.1,
+      "unit": "с",
+      "judge": "J1"
+    },
+    {
+      "start": "S001",
+      "no": 4,
+      "value": 5.1,
+      "unit": "м",
+      "judge": "J1"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+test_cli_foul (test_interface.InterfaceTest.test_cli_foul) ... ok
+test_manual_entry (test_interface.InterfaceTest.test_manual_entry) ... ok
+test_menu_query (test_interface.InterfaceTest.test_menu_query) ... ok
+test_period (test_interface.InterfaceTest.test_period) ... ok
+test_bad_values (test_project.ProtocolTest.test_bad_values) ... ok
+test_conflict (test_project.ProtocolTest.test_conflict) ... ok
+test_duplicate_key (test_project.ProtocolTest.test_duplicate_key) ... ok
+test_empty (test_project.ProtocolTest.test_empty) ... ok
+test_empty_group (test_project.ProtocolTest.test_empty_group) ... ok
+test_export (test_project.ProtocolTest.test_export) ... ok
+test_file_conflict (test_project.ProtocolTest.test_file_conflict) ... ok
+test_foreign_key (test_project.ProtocolTest.test_foreign_key) ... ok
+test_import_again (test_project.ProtocolTest.test_import_again) ... ok
+test_index (test_project.ProtocolTest.test_index) ... ok
+test_invalid_header (test_project.ProtocolTest.test_invalid_header) ... ok
+test_main (test_project.ProtocolTest.test_main) ... ok
+test_missing_and_foul (test_project.ProtocolTest.test_missing_and_foul) ... ok
+test_other_queries (test_project.ProtocolTest.test_other_queries) ... ok
+test_ranking (test_project.ProtocolTest.test_ranking) ... ok
+test_reload_after_jump (test_project.ProtocolTest.test_reload_after_jump) ... ok
+test_rollback (test_project.ProtocolTest.test_rollback) ... ok
+test_same_start (test_project.ProtocolTest.test_same_start) ... ok
+test_star (test_project.ProtocolTest.test_star) ... ok
+test_success (test_project.ProtocolTest.test_success) ... ok
+test_unit_and_limit (test_project.ProtocolTest.test_unit_and_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.177s
+
+OK

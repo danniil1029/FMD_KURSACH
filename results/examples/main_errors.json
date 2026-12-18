@@ -1,0 +1,30 @@
+[
+  {
+    "source": "athletes.csv",
+    "position": 26,
+    "id": "A99",
+    "attempt": null,
+    "reason": "Неизвестная категория, допустимы A и B"
+  },
+  {
+    "source": "protocol.json/results",
+    "position": 154,
+    "id": "S999",
+    "attempt": 1,
+    "reason": "Старт не найден"
+  },
+  {
+    "source": "protocol.json/results",
+    "position": 155,
+    "id": "S001",
+    "attempt": 3,
+    "reason": "Неверная единица, ожидается «м»"
+  },
+  {
+    "source": "protocol.json/results",
+    "position": 156,
+    "id": "S001",
+    "attempt": 4,
+    "reason": "Номер попытки вне диапазона 1–3"
+  }
+]

@@ -1,0 +1,151 @@
+{
+  "team": [
+    {
+      "team_id": "T1",
+      "name": "Вектор"
+    },
+    {
+      "team_id": "T2",
+      "name": "Стрела"
+    }
+  ],
+  "athlete": [
+    {
+      "athlete_id": "A01",
+      "name": "Ирина Лукина",
+      "category": "A",
+      "team_id": "T1"
+    },
+    {
+      "athlete_id": "A02",
+      "name": "Анна Зотова",
+      "category": "A",
+      "team_id": "T2"
+    },
+    {
+      "athlete_id": "A03",
+      "name": "Лев Ильин",
+      "category": "B",
+      "team_id": "T1"
+    },
+    {
+      "athlete_id": "A04",
+      "name": "Олег Юдин",
+      "category": "B",
+      "team_id": "T2"
+    }
+  ],
+  "discipline": [
+    {
+      "code": "LJ",
+      "name": "Прыжок в длину",
+      "unit": "м",
+      "limit_n": 3
+    },
+    {
+      "code": "R100",
+      "name": "Бег на 100 м",
+      "unit": "с",
+      "limit_n": 1
+    },
+    {
+      "code": "SP",
+      "name": "Толкание ядра",
+      "unit": "м",
+      "limit_n": 3
+    }
+  ],
+  "competition": [
+    {
+      "meet_id": "M1",
+      "title": "Кубок кампуса. Этап 1",
+      "day": "2026-05-16"
+    }
+  ],
+  "start": [
+    {
+      "start_id": "S001",
+      "meet_id": "M1",
+      "athlete_id": "A01",
+      "code": "LJ"
+    },
+    {
+      "start_id": "S002",
+      "meet_id": "M1",
+      "athlete_id": "A02",
+      "code": "LJ"
+    },
+    {
+      "start_id": "S003",
+      "meet_id": "M1",
+      "athlete_id": "A03",
+      "code": "R100"
+    },
+    {
+      "start_id": "S004",
+      "meet_id": "M1",
+      "athlete_id": "A04",
+      "code": "R100"
+    },
+    {
+      "start_id": "S005",
+      "meet_id": "M1",
+      "athlete_id": "A01",
+      "code": "R100"
+    }
+  ],
+  "result": [
+    {
+      "start_id": "S001",
+      "attempt": 1,
+      "mark": 5.12
+    },
+    {
+      "start_id": "S001",
+      "attempt": 2,
+      "mark": null
+    },
+    {
+      "start_id": "S002",
+      "attempt": 1,
+      "mark": 5.34
+    },
+    {
+      "start_id": "S003",
+      "attempt": 1,
+      "mark": 12.4
+    },
+    {
+      "start_id": "S005",
+      "attempt": 1,
+      "mark": null
+    }
+  ],
+  "journal": [
+    {
+      "start_id": "S001",
+      "attempt": 1,
+      "judge": "J2"
+    },
+    {
+      "start_id": "S001",
+      "attempt": 2,
+      "judge": "J2"
+    },
+    {
+      "start_id": "S002",
+      "attempt": 1,
+      "judge": "J3"
+    },
+    {
+      "start_id": "S003",
+      "attempt": 1,
+      "judge": "J1"
+    },
+    {
+      "start_id": "S005",
+      "attempt": 1,
+      "judge": "J3"
+    }
+  ]
+}
